@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1096152929716",
+    "project_id": "nammarastehealth-43a07",
+    "storage_bucket": "nammarastehealth-43a07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096152929716:android:76f84ea6c893dd1c7ecee1",
+        "android_client_info": {
+          "package_name": "com.example.nammarastehealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW-Jf1rsPwrdPl-HpSxZ-OHxSLQjVUQpA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
